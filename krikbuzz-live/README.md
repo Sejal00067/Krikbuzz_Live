@@ -41,7 +41,7 @@ Open `http://localhost:5173`. Create an account. The admin account is the email 
 
 For a hosted API, create `client/.env`:
 ```env
-VITE_API_URL=https://your-api-domain.example
+VITE_API_URL=https://krikbuzz-backend-dahs.onrender.com
 ```
 Then run `npm run build` and deploy `client/dist` to a static host. Deploy the backend to a Node host and use MongoDB Atlas. Set `CLIENT_ORIGIN` to the exact deployed frontend origin.
 
